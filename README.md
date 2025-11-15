@@ -1,1 +1,1 @@
-# PC-autolocking-system-using-face-recognition-
+# pc-autolocking-system-using-facerecognition
